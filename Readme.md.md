@@ -1,11 +1,12 @@
-# Gerli    
+# Sentiment Analysis Network Training
 
-software engineer project.    
-Participation    
--------------------------    
-[SunnerLi](https://github.com/SunnerLi)    
-[Han-xun Huang](https://github.com/msn9110)    
-[Hong-lun Jhang](https://github.com/s910503486f)    
-[Yu-syuan Hu](https://github.com/sandy89876)    
-[Jyun-wei Huang](https://github.com/TerrenceHuang)     
-Yi-shan Jhuang    
+In this project, we use CNN to accomplish the sentiment analysis task.  
+You should revised the default value in the train.py to feet your requirement. 
+<br/>
+<br/>
+Usage     
+------------------------- 
+You should raise the permission of bash scripts    
+* Train: ```./train.py```     
+* Push: ```./push.sh```      
+* Pull: ```./pull.sh```     
