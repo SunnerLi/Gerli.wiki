@@ -2,7 +2,7 @@
 An integration accounting system based on sentiment analysis
 
 <p align="center">
-  <img src="https://github.com/SunnerLi/Gerli/blob/master/project%E6%AA%94%E6%A1%88/gerli_icon_3.png"/>
+  <img src="https://github.com/SunnerLi/Gerli/blob/master/project%E6%AA%94%E6%A1%88/gerli_icon_3.png" width=128 height=128/>
 </p> 
 
 Abstract
